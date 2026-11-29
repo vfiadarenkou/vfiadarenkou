@@ -26,6 +26,10 @@ Backend Developer focused on building fast, reliable, and well-structured web ap
 
 ### 🚀 Featured Projects
 
+* **Deals & Customers API (CRM)** — An asynchronous REST API for managing business workflows.
+  * **Stack:** FastAPI, Async SQLAlchemy, PostgreSQL, Alembic.
+  * **Features:** Relational database design, asynchronous integration testing, and strict REST API conventions.
+
 * **Task Manager** — A full-featured task management web application.
   * **Stack:** Django, PostgreSQL, Tailwind CSS, Pytest, Ruff.
   * **Features:** Implemented user authentication, task filtering, status management, and complete test coverage with CI integration.
@@ -33,10 +37,6 @@ Backend Developer focused on building fast, reliable, and well-structured web ap
 * **Page Analyzer** — A web application that analyzes web pages for SEO suitability.
   * **Stack:** Flask, PostgreSQL (Psycopg3), BeautifulSoup4, Requests.
   * **Features:** HTML parsing, URL validation, and persistent analysis history tracking.
-
-* **Deals & Customers API (CRM)** — An asynchronous REST API for managing business workflows.
-  * **Stack:** FastAPI, Async SQLAlchemy, PostgreSQL, Alembic.
-  * **Features:** Relational database design, asynchronous integration testing, and strict REST API conventions.
 
 ---
 
