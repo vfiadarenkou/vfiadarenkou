@@ -26,7 +26,7 @@ Backend Developer focused on building fast, reliable, and well-structured web ap
 
 ### 🚀 Featured Projects
 
-* **Deals & Customers API (CRM)** — An asynchronous REST API for managing business workflows.
+* **Deals & Customers API (CRM)** ![IN PROGRESS](https://img.shields.io/badge/status-in_progress-blue) — An asynchronous REST API for managing business workflows.
   * **Stack:** FastAPI, Async SQLAlchemy, PostgreSQL, Alembic.
   * **Features:** Relational database design, asynchronous integration testing, and strict REST API conventions.
 
