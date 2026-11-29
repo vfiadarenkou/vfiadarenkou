@@ -42,7 +42,7 @@ Backend Developer focused on building fast, reliable, and well-structured web ap
 
 ### 📈 GitHub Activity Stats
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=painkiller2001&theme=transparent&hide_border=true&border_radius=4.2)](https://git.io/streak-stats)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=vfiadarenkou&theme=transparent&hide_border=true&border_radius=4.2)](https://git.io/streak-stats)
 
 ---
 
