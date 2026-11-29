@@ -50,4 +50,4 @@ Backend Developer focused on building fast, reliable, and well-structured web ap
 
 * **Linkedin:** [Valery Fiadarenkou](https://www.linkedin.com/in/valery-fiadarenkou-730388221/)
 * **Telegram:** @IMMORTAL_COURAGE
-* **Email:** fff-fedorenkov@yandex.by
+* **Email:** v.fiadarenkou@gmail.com
