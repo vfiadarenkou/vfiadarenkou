@@ -8,9 +8,11 @@ Backend Developer focused on building fast, reliable, and well-structured web ap
 
 <p align="center">
   <a href="https://github.com/painkiller2001">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,sqlite,docker,html,css,githubactions,linux"/>
+    <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,sqlite,docker,git,github,githubactions,linux,bash"/>
   </a>
 </p>
+
+**Core Stack:** AsyncIO • SQLAlchemy 2.0 • Alembic • Pydantic v2 • Pytest • JWT / RBAC
 
 **Databases & ORM:**
 * PostgreSQL, SQLite, Async SQLAlchemy, Django ORM, Alembic, Migrations
