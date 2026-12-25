@@ -8,7 +8,7 @@ Backend Developer focused on building fast, reliable, and well-structured web ap
 
 <p align="center">
   <a href="https://github.com/painkiller2001">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,sqlite,redis,rabbitmq,docker,html,css,githubactions,linux"/>
+    <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,sqlite,docker,html,css,githubactions,linux"/>
   </a>
 </p>
 
